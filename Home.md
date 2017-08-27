@@ -10,7 +10,7 @@ Kategori pengguna :
 - Kabupaten
 
 Login dilakukan dengan mengisikan `Email` dan `Password`
-![login](https://git.stis.ac.id/hakimirza/monitor//uploads/c5afa463723c69b9d5ced4819e2768b5/login.PNG)
+![login](https://git.stis.ac.id/hakimirza/monitor/uploads/c5afa463723c69b9d5ced4819e2768b5/login.PNG)
 
 ## Home ##
 Halaman **Home** adalah halaman yang pertama ditampilkan setelah login berhasil. Konten utama halaman ini berisi tabel survei yang tersedia bagi pengguna untuk dimonitoring lengkap dengan fitur *sorting*, *pagination*, dan *search*.
